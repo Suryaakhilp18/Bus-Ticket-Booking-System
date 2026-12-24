@@ -1,0 +1,8 @@
+*
+!bus/
+!bus/*.java
+!web/
+!web/*
+!server.js
+!schema.sql
+!Dockerfile
