@@ -1,0 +1,10 @@
+out/
+data/
+*.class
+*.jar
+*.zip
+.env*
+node_modules/
+*.log
+.idea/
+.vscode/
